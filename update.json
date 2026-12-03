@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "2.0.46",
+    "version":  "2.0.47",
     "minimumVersion":  "1.7.7",
-    "packageUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.46/MSK_PDF_Pro_Update_v2.0.46.zip",
-    "sha256":  "73CD7463145765E60BADA2B063F04B7E2007C17A33E5C39606D9E446907EABF9",
-    "installerUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.46/MSK_PDF_Pro_Setup_v2.0.46.exe",
-    "notes":  "Abre automaticamente PDFs baixados e OCR sem freio de energia do Windows",
-    "publishedAt":  "2026-12-01",
+    "packageUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.47/MSK_PDF_Pro_Update_v2.0.47.zip",
+    "sha256":  "5A712AD5F95884CDDF5B64040B69387D526D2171AC5CC2FF41C2DEDCA20B67B4",
+    "installerUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.47/MSK_PDF_Pro_Setup_v2.0.47.exe",
+    "notes":  "Zoom com Ctrl+roda do mouse agora fica ancorado no ponteiro, como no Acrobat: a pagina nao se perde mais, mesmo em processos com milhares de paginas. Degraus de zoom iguais aos do Acrobat, sem piscar em branco ao ampliar, e pagina centralizada ao maximizar a janela.",
+    "publishedAt":  "2026-12-03",
     "files":  [
                   "pdfmsk3.exe",
                   "ghostscript"
