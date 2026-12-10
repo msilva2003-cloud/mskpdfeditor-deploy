@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "2.0.47",
+    "version":  "2.0.48",
     "minimumVersion":  "1.7.7",
-    "packageUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.47/MSK_PDF_Pro_Update_v2.0.47.zip",
-    "sha256":  "5A712AD5F95884CDDF5B64040B69387D526D2171AC5CC2FF41C2DEDCA20B67B4",
-    "installerUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.47/MSK_PDF_Pro_Setup_v2.0.47.exe",
-    "notes":  "Zoom com Ctrl+roda do mouse agora fica ancorado no ponteiro, como no Acrobat: a pagina nao se perde mais, mesmo em processos com milhares de paginas. Degraus de zoom iguais aos do Acrobat, sem piscar em branco ao ampliar, e pagina centralizada ao maximizar a janela.",
-    "publishedAt":  "2026-12-03",
+    "packageUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.48/MSK_PDF_Pro_Update_v2.0.48.zip",
+    "sha256":  "D1DEF028FDDC36F3E8522D2BD9848DCD9516D1B64AF8048A2CAA9D804C81EEBB",
+    "installerUrl":  "https://github.com/msilva2003-cloud/mskpdfeditor-deploy/releases/download/v2.0.48/MSK_PDF_Pro_Setup_v2.0.48.exe",
+    "notes":  "Busca: destaque e rolagem no lugar certo em PDFs com paginas de tamanhos diferentes. Anotacoes e miniaturas no estilo do Acrobat; abrir PDFs automaticamente de outros apps e da impressora.",
+    "publishedAt":  "2026-12-10",
     "files":  [
                   "pdfmsk3.exe",
                   "ghostscript"
